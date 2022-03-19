@@ -11,5 +11,6 @@
    c.	Request review  
    d.	If problem is insufficiently solved, go back to step 4  
 9.	Merge request
-10.	Navigate back to main
-11.	Sync main
+10.     Delete Branch
+11.	Navigate back to main
+12.	Sync main
